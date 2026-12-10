@@ -1,0 +1,4 @@
+.env.local
+.env*
+art/gen/
+node_modules/

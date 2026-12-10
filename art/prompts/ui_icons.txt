@@ -1,0 +1,6 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png
+Game UI icon sheet for a cute tower defense game, items separated in a grid: a red heart (lives), a gold coin, a pink dragon crystal gem (premium currency), a gold star, a round blue button, a round orange button, a round green button, a long rounded cream panel with a thin wooden rim, a small wooden signboard, a round portrait frame with a gold rim, an empty round empty-slot stone platform, a pink crystal heart on a stone altar (the thing the player defends).
+The reference image is the art style to match exactly. Clean shapes, no letters or numbers.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.
+Put everything on a flat, solid pure magenta background (#FF00FF) with no gradient, no floor, no cast shadow on the background and no text, so it can be cut out. Leave clear magenta space between items.

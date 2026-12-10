@@ -1,0 +1,7 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png
+Game sprite sheet of six enemy monsters for a cute tower defense game, in two rows of three, all facing right, walking pose, same scale where noted:
+1) 小魇 imp: small round purple imp with tiny horns, angry eyes, stubby feet. 2) 疾影 runner: a slim pink fox-lizard leaning forward, running fast with speed lines. 3) 石甲 brute: a chunky grey stone golem with moss on top and glowing yellow eyes, twice the imp's size. 4) 幽魂 ghost: a translucent mint-green sheet ghost with a wavy bottom and blush cheeks, floating. 5) 夜蝠 bat: a purple bat with spread wings and yellow eyes, flying. 6) 魇王 boss: a big round crimson demon king with a purple cape, curved cream horns and a small gold crown, three times the imp's size.
+The reference image is the art style to match exactly. Cute rather than scary.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.
+Put everything on a flat, solid pure magenta background (#FF00FF) with no gradient, no floor, no cast shadow on the background and no text, so it can be cut out. Leave clear magenta space between items.

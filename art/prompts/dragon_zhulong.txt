@@ -1,0 +1,7 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png,art/px/dragonart_zhulong.px
+Game sprite sheet of one hero for a cute tower defense game: 钟晚晴 (Zhong Wanqing), a red eastern Chinese dragon with a black mane, golden horns, glowing golden eyes, a cream belly and a flame-tipped tail; she spits fireballs.
+The first reference image is the art style to match exactly. The second reference image is her real dragon form: keep her colors, horns, markings and overall identity, but redraw her as a cute chibi with a big head, big shiny eyes, a round body and stubby legs.
+Draw her three times in one row, all facing right, all the same size: 1) idle, standing proud; 2) attacking, mid-attack with her effect; 3) hurt, flinching with a sweat drop.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.
+Put everything on a flat, solid pure magenta background (#FF00FF) with no gradient, no floor, no cast shadow on the background and no text, so it can be cut out. Leave clear magenta space between items.

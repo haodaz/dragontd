@@ -1,0 +1,6 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png
+Game sprite sheet for a snake-like chain enemy made of round segments, for a cute tower defense game. Draw these separately in one row, seen from a high three-quarter top-down angle: 1) a plain segment: a glossy purple orb with a lighter belly; 2) an armored segment: a grey-blue orb wrapped in riveted steel bands; 3) a warded segment: a mint-teal orb with a glowing white star rune; 4) the head: a cute serpent head facing right with small golden horn fins, angry red eyes and a forked tongue, sized like one and a half segments; 5) a small burst of purple shards for when a segment breaks.
+The reference image is the art style to match exactly.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.
+Put everything on a flat, solid pure magenta background (#FF00FF) with no gradient, no floor, no cast shadow on the background and no text, so it can be cut out. Leave clear magenta space between items.

@@ -1,0 +1,5 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png
+A landscape 16:9 background for the home base screen of a cute dragon tower defense game: a cozy hilltop camp of dragon guardians at sunset, with colorful tents, banners, a wooden gate, lanterns, and a big glowing pink crystal heart on a stone shrine in the middle distance. Leave the left third calm and uncluttered because a character portrait will stand there. No characters, no UI, no text.
+The reference image is the art style to match exactly.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.

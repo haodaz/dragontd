@@ -1,0 +1,6 @@
+# aspect: 16:9
+# ref: art/gen/style_key.png
+Game sprite sheet of one defense tower type for a cute tower defense game, three upgrade levels side by side from left to right, each standing on its own, same viewing angle (high three-quarter top-down), bottoms aligned on one line: BALLISTA (cold steel): a big wooden crossbow siege engine on a low stone base. Level 1: small crossbow. Level 2: larger bow with iron fittings. Level 3: heavy double-bow ballista with a red pennant and brass plates.
+The reference image is the art style to match exactly. Each level should look clearly bigger and fancier than the last.
+Art style: original cute chibi cartoon fantasy, like a polished mobile tower defense game. Thick dark plum outlines, bright saturated colors, soft cel shading with one highlight, chunky rounded shapes, big friendly proportions. Do not copy any existing game's characters, logos or UI.
+Put everything on a flat, solid pure magenta background (#FF00FF) with no gradient, no floor, no cast shadow on the background and no text, so it can be cut out. Leave clear magenta space between items.
