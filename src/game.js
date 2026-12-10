@@ -104,7 +104,7 @@ function newGame() {
   S = {
     mode: 'play', gold: 260, lives: 20, wave: 0, waveActive: false,
     spawnQ: [], spawnT: 0, enemies: [], towers: [], fx: [], projs: [], texts: [],
-    placing: null, selected: null, speed: 1, paused: false, cutin: null, time: 0, hint: '点下面的龙娘，再点空地把她放上去',
+    placing: null, selected: null, speed: 1, paused: false, cutin: null, time: 0, hint: '点下面的头像，再点路边空地放下',
   };
 }
 const store = {
@@ -644,7 +644,7 @@ function drawTitle(now) {
   for (let i = 0; i < 24; i++) star4((i * 97) % W, (i * 61 + t * 8 * (1 + i % 3)) % H, 1 + (i % 3) * 0.6, '#cfe8ff', 0.3 + 0.3 * Math.sin(t * 2 + i));
   text('龙心守卫', W / 2, 92, 40, '#fff', 'center', '#ffb347', 800);
   glowLine(60, 122, W - 60, 122, '#ffd45a');
-  text('和龙娘们一起，守住龙心', W / 2, 142, 13, '#cfd8ff');
+  text('和巨龙一起，守住龙心', W / 2, 142, 13, '#cfd8ff');
   // fan of human-form portraits, the middle one swapping to her dragon form
   const n = DRAGONS.length, ph = 190;
   DRAGONS.forEach((d, i) => {
@@ -674,7 +674,7 @@ function frame(now) {
   if (scene === 'loading') {
     ctx.fillStyle = '#0b1020'; ctx.fillRect(0, 0, W, H);
     text('龙心守卫', W / 2, H / 2 - 40, 30, '#fff', 'center', '#ffb347', 800);
-    text(loadErr ? '载入失败：' + loadErr : '正在描绘龙娘……', W / 2, H / 2 + 4, 13, '#cfd8ff');
+    text(loadErr ? '载入失败：' + loadErr : '正在描绘巨龙……', W / 2, H / 2 + 4, 13, '#cfd8ff');
     ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fillRect(80, H / 2 + 26, 200, 3);
     ctx.fillStyle = '#ffd45a'; ctx.fillRect(80, H / 2 + 26, 200 * loadP, 3);
   } else if (scene === 'title') {
